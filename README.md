@@ -1,5 +1,5 @@
 
-Hello! I am Daniel Liu, currently a sophomore at Princeton University. I plan on majoring in Mathematics or Computer Science and getting a minor in the other. Additionally, I plan on getting minors in French Horn Performance and Conducting.
+Hello! I am Daniel Liu, currently a senior at Princeton University and exchange student at the Royal College of Music (in London!). I am majoring in Computer Science. Additionally, I am getting minors in French Horn Performance and Applied and Computational Mathematics.
 
 This git repo contains some of the projects I've created over the years, independently, as part of classes, and in hackathons. I included some brief descriptions of each project below, which I hope are helpful.
 
