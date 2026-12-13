@@ -1,11 +1,31 @@
+# Daniel Liu
 
-Hello! I am Daniel Liu, currently a senior at Princeton University and exchange student at the Royal College of Music (in London!). I am majoring in Computer Science. Additionally, I am getting minors in French Horn Performance and Applied and Computational Mathematics.
+Hi! I'm Daniel, a **Forward Deployed Software Engineer at Palantir** in New York. I graduated from Princeton University in 2026 with a B.A. in Computer Science and a minor in French Horn Performance.
 
-This git repo contains some of the projects I've created over the years, independently, as part of classes, and in hackathons. I included some brief descriptions of each project below, which I hope are helpful.
+This site collects projects I've made over the years: recent work first, then older projects from classes and hackathons.
 
-Feel free to contact me at dhxl2014@gmail.com, or on [LinkedIn](https://www.linkedin.com/in/daniel-h-liu/).
+Find me on [LinkedIn](https://www.linkedin.com/in/daniel-h-liu/) or [GitHub](https://github.com/daniel-h-liu), or email me at dhxl2014@gmail.com.
 
-# Project Descriptions
+# Recent Projects
+
+- [Avatar](https://github.com/daniel-h-liu/meki-avatar) - Unity/C# (Senior Thesis, 2025–2026)
+
+  Advised by Profs. Elizabeth Margulis and Parastoo Abtahi. Avatar is the first tool that lets listeners report the physical sensations of musical groove, known as musically-evoked kinesthetic imagery (MEKI). It is now a primary data collection method in a PhD dissertation.
+
+- Is Mozart Really That Popular? - Python (Junior Thesis, 2024–2025)
+
+  Advised by Prof. Brian Kernighan. I parsed 180+ years of New York Philharmonic concert data and visualized how rarely women and minority composers are programmed.
+
+- [Show Price Scraper](https://github.com/daniel-h-liu/show-price-scraper) - Python
+
+  Tracks ticket prices for every performance of the NYC shows I follow, emails a daily digest of the cheapest dates, and flags deals at least 20% below a date's usual price. A read-only copy of its price history is [live here](https://daniel-h-liu.github.io/show-price-scraper/).
+
+- [Shop Pin](https://github.com/daniel-h-liu/shop-pin) - Next.js/TypeScript
+
+  Paste a Pinterest board and it identifies each product with Gemini vision, searches several retailers in parallel, and shows the cheapest verified matches with a confidence badge.
+
+# Earlier Projects
+
 
 - *Autocomplete Engine - Java
 
