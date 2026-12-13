@@ -1,38 +1,46 @@
+# Hi, I'm Daniel 👋
 
-Hello! I am Daniel Liu, currently a senior at Princeton University and exchange student at the Royal College of Music (in London!). I am majoring in Computer Science. Additionally, I am getting minors in French Horn Performance and Applied and Computational Mathematics.
+I'm a **Forward Deployed Software Engineer at Palantir** in New York. I graduated from Princeton in 2026 with a B.A. in Computer Science and a minor in French Horn Performance. I like building practical tools that people actually use, especially at the intersection of humans and music.
 
-This git repo contains some of the projects I've created over the years, independently, as part of classes, and in hackathons. I included some brief descriptions of each project below, which I hope are helpful.
+[LinkedIn](https://linkedin.com/in/daniel-h-liu) · [dhxl2014@gmail.com](mailto:dhxl2014@gmail.com)
 
-Feel free to contact me at dhxl2014@gmail.com, or on [LinkedIn](https://www.linkedin.com/in/daniel-h-liu/).
+## Featured projects
 
-# Project Descriptions
+### [Avatar: Self-Reporting Musically-Evoked Kinesthetic Imagery](https://github.com/daniel-h-liu/meki-avatar)
+*Senior thesis, 2025–26 · Unity, C#*
 
-- *Autocomplete Engine - Java
+Advised by Profs. Elizabeth Margulis and Parastoo Abtahi. The first tool that lets listeners report the physical sensations of musical groove (musically-evoked kinesthetic imagery, or MEKI). It is now a primary data collection method in a PhD dissertation.
 
-  This project was made as part of my COS226: Data Structures and Algorithm class. I worked with a partner to create an Autocomplete Engine in Java that, given a text file of queries, would predict (and weight) the possible words that the user was trying to type at that second. I included the AutoCompleteGUI.java file, provided by my teacher Kevin Wayne, as a more visual way of testing the functionality of the program.
+### [Is Mozart Really That Popular? An Analysis of the New York Philharmonic's Performance History and Concert Programming](https://github.com/daniel-h-liu/COS-IW-Spring)
+*Junior thesis, 2025 · Python, pandas, Plotly, matplotlib*
 
-- *Seam Carving - Java
+Advised by Prof. Brian Kernighan. Parsed 180+ years of New York Philharmonic concert data into a queryable dataset and built interactive and animated visualizations showing how rarely women and minority composers are programmed.
 
-  This is an algorithm that can be used to dynamically resize an image with an awareness of its content. by 'carving' removable seams through the photo. Employing dynamic programming to calculate the energy (in terms of color) of the image's pixels, it 'carves' seams through the photo that removes the least-significant pixels to reach a new desired image size. This was made in the same COS226: Data Structures and Algorithms class.
+### [How the Brain Hears a Story: Acoustic Features, Music and Speech in Naturalistic fMRI](https://github.com/daniel-h-liu/neu480-final-project)
+*NEU 480 final project, 2026 · Python, librosa, scikit-learn, nilearn, BrainIAK*
 
-- *2D Nearest Neighbor Search - Java
+Built an end-to-end pipeline that aligns a 25-minute radio drama with fMRI data from 21 listeners in the Narratives dataset. It extracts sound energy, spectral flux, pitch and 13 MFCCs, convolves them with a hemodynamic response, and labels every scan as speech or music by combining a CNN audio segmenter with a word-level transcript. Results: an SVM decodes music vs. speech from auditory cortex activity at 68% accuracy (chance is 50%), listeners' brains synchronize significantly more at loud moments (p = 0.018), and the auditory cortex responds a full scan earlier than the dataset's standard alignment assumes.
 
-  This project explores the applications of K-d trees, specifically a 2-D tree that supports range searches and nearest neighbor searches on a 2D grid. Either points or rectangles can be inputted as queries, or the RangeSearchVisualizer.java and NearestNeighborVisualer.java can be used to visually test the program. This was coded with a partner in COS 226: Data Structures and Algorithms.
-  
-- [Awareness Website](Awareness) - HTML/JS/CSS
+### [NYC Show Tracker](https://github.com/daniel-h-liu/show-price-scraper)
+*Python, SQLite*
 
-  I created this project with a partner during the 24-Hour 2021 TeenHacksLI Spring 2021 Hackathon and it won the Best Use Of Qoom award. Its intent was to demonstrate the concept of an 'awareness hub,' where users could share news and raise awarenesss about whatever topic they wished on a working forum, test their knowledge with quizzes, and play around with interactive images. An online version can be found at: https://replit.com/@dliu22/Awareness.
-  
-- [ID3 Algorithm](ID3-Algorithm) - Java
+Checks the price of every upcoming performance of the NYC shows I track each morning, emails a digest of the cheapest dates, and flags a **Deal** when a date is 20%+ below its usual price. It also publishes a read-only [price-history page](https://daniel-h-liu.github.io/show-price-scraper/). Free to run, with a hand-written scraper for each ticket site.
 
-  This project was made by a group that I led as part of my high school's AI, Cybersecurity, & Beyond class. It it our implementation of the ID3 algorithm, which calculates entropies and gains of user choices and based on those values, generate decision trees. An online version can be found at: https://replit.com/@dliu22/ID3-Algorithm.
-  
-- [Pandemic Assistant Website](Pandemic-App) - Java
-  
-  Made during the 24-Hour TeenHacksLI Fall 2020 Hackathon in a group of 4, this project aimed to combat the sedentariness brought on by the pandemic by recommending nearby recreational areas that a user could go to to stay active. It is unfortunately no longer functional, as the API keys we used at the time of the website's creation, to access geographical information and perform conversions such as location names to lat-long coordinates, have since expired. This project won 3rd place in the competition.
-  
-- [Voice-Recognition Pokedex](VoicePokedex) - JS
+### [Shop-pin!](https://github.com/daniel-h-liu/shop-pin)
+*Next.js, TypeScript, Gemini*
 
-  This project was an independent project inspired by the Pokedex from Pokemon, which was a voice-activated encyclopedia of information about different Pokemon. To use this program, speak a Pokemon's name clearly into the computer's microphone, and the program, which uses p5.js to parse spoken word into strings, connects that name to PokeAPI to output relevant information. An online version can be found at: https://voicepokedex.dliu22.repl.co.
+Paste a Pinterest board and it identifies each product with Gemini vision, searches several retailers in parallel, and returns the cheapest verified matches with a confidence badge.
 
-*Projects marked with a star cannot be uploaded to a public repository as they were made for a class assignment and it would violate an academic honor code. However, I am more than happy to answer any questions or provide more information about each project.
+## Earlier projects
+
+- **[Awareness Hub](https://github.com/daniel-h-liu/daniel-h-liu.github.io/tree/main/Awareness)** · *HTML, JS, CSS* · Won Best Use of Qoom at the TeenHacksLI Spring 2021 hackathon. A site where users raise awareness on a working forum, test themselves with quizzes and explore interactive images.
+- **[Pandemic Assistant](https://github.com/daniel-h-liu/daniel-h-liu.github.io/tree/main/Pandemic-App)** · *JavaScript* · 3rd place at TeenHacksLI Fall 2020. Recommended nearby places to stay active during the pandemic (no longer working, expired API keys)
+- **[Voice-Recognition Pokédex](https://github.com/daniel-h-liu/daniel-h-liu.github.io/tree/main/VoicePokedex)** · *JavaScript, p5.js* · A real life Pokédex--say a Pokémon's and pull its details from PokeAPI.
+- **[ID3 Decision Trees](https://github.com/daniel-h-liu/daniel-h-liu.github.io/tree/main/ID3-Algorithm)** · *Java* · I led a team implementation of the ID3 algorithm that builds decision trees from entropy and information gain
+
+## Toolbox
+
+- **Languages:** TypeScript, Python, Java, C#, Go, C, SQL, JavaScript
+- **Tools:** React, Next.js, PySpark, PyTorch, scikit-learn, Docker, Git, Linux, CI/CD
+
+When I'm not coding, I'm usually doing something, anything, everything, related to music. Ask me about any shows I'm working on, pieces I'm learning, or my song of the week!
