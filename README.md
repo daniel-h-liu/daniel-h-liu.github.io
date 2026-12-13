@@ -1,6 +1,6 @@
 # Hi, I'm Daniel 👋
 
-I'm a **Forward Deployed Software Engineer at Palantir** in New York. I graduated from Princeton in 2026 with a B.A. in Computer Science and a minor in French Horn Performance. I like building practical tools that people actually use, especially where data, people and music meet.
+I'm a **Forward Deployed Software Engineer at Palantir** in New York. I graduated from Princeton in 2026 with a B.A. in Computer Science and a minor in French Horn Performance. I like building practical tools that people actually use, especially at the intersection of humans and music.
 
 [LinkedIn](https://linkedin.com/in/daniel-h-liu) · [GitHub](https://github.com/daniel-h-liu) · [dhxl2014@gmail.com](mailto:dhxl2014@gmail.com)
 
@@ -40,4 +40,4 @@ Paste a Pinterest board and it identifies each product with Gemini vision, searc
 - **Languages:** TypeScript, Python, Java, C#, Go, C, SQL, JavaScript
 - **Tools:** React, Next.js, PySpark, PyTorch, scikit-learn, Docker, Git, Linux, CI/CD
 
-When I'm not coding, I'm usually conducting or playing horn. At Princeton I was Music Director of Triangle Club and conductor of Camerata.
+When I'm not coding, I'm usually doing something, anything, everything, related to music. Ask me about any shows I'm working on, pieces I'm learning, or my song of the week!
